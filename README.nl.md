@@ -10,7 +10,7 @@
 
 - **Kun je Instagram Reels uitzetten?** Nee, Instagram heeft daar geen knop voor.
 - **Kun je YouTube Shorts uitzetten?** Deels: de Shorts-feedlimiet kan op nul, maar volwassenen kunnen hem wegklikken.
-- **Gratis, niets te kopen, berichten blijven werken:** StillTabs en FeedOff.
+- **Gratis, niets te kopen, berichten blijven werken:** StillTabs, FeedOff en Nope.
 - **Behandelt gebruikers het best:** StillTabs, de enige app die alle 14 consumentencontroles haalt.
 - **Instagram alleen voor berichten:** de Blackout-modus van StillTabs (gratis).
 - **Ook TikTok nodig:** minulo (basis gratis, Pro betaald).
@@ -35,23 +35,23 @@
 |---|---|---|---|---|
 | [StillTabs](https://apps.apple.com/us/app/id6761367777) | Eigen app | Geen | Ja | 14/14 |
 | [FeedOff](https://apps.apple.com/us/app/id6815511380) | Eigen app | Geen | Ja | 13/14 |
-| [Slowth](https://apps.apple.com/us/app/id6764140763) | Safari-extensie | Alleen fooi | Op de website | 13/14 |
+| [Slowth](https://apps.apple.com/us/app/id6764140763) | Safari-extensie | Alleen fooi | Op de website | 12/14 |
 | [Nope](https://apps.apple.com/us/app/id6768192042) | Eigen app (plus Safari-extensie) | Geen | Ja | 12/14 |
-| [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | Eigen app | Gratis basis, Pro betaald | Ja | 11/14 |
-| [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | Eigen app | Gratis basis, Pro betaald | Ja | 11/14 |
-| [minulo](https://apps.apple.com/us/app/id6809352229) | Eigen app | Gratis basis, Pro betaald | Ja | 9/14 |
-| [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Safari-extensie | Gratis basis, Pro betaald | Op de website | 9/14 |
-| [#blockit](https://apps.apple.com/us/app/id1492879257) | Safari-extensie | Abonnement | Op de website | 8/14 |
-| [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Schermuitzending | Gratis basis, Pro betaald | Ja | 6/14 |
+| [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | Eigen app | Gratis basis, Pro betaald | Ja | 10/14 |
+| [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | Eigen app | Gratis basis, Pro betaald | Ja | 10/14 |
+| [minulo](https://apps.apple.com/us/app/id6809352229) | Eigen app | Gratis basis, Pro betaald | Ja | 8/14 |
+| [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Safari-extensie | Gratis basis, Pro betaald | Op de website | 8/14 |
+| [#blockit](https://apps.apple.com/us/app/id1492879257) | Safari-extensie | Abonnement | Op de website | 7/14 |
+| [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Schermuitzending | Gratis basis, Pro betaald | Ja | 5/14 |
 | [Dull](https://apps.apple.com/us/app/id6759723829) | Eigen app | Abonnement | Ja | 6/14 |
-| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Eigen app | Abonnement | Ja | 4/14 |
-| [one sec](https://apps.apple.com/us/app/id1532875441) | Blokkeert hele app | Gratis basis, Pro betaald | Nee | 10/13 |
-| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Blokkeert hele app | Alleen fooi | Nee | 9/14\* |
-| [Opal](https://apps.apple.com/us/app/id1497465230) | Blokkeert hele app | Abonnement | Nee | 5/14 |
+| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Eigen app | Abonnement | Ja | 3/14 |
+| [one sec](https://apps.apple.com/us/app/id1532875441) | Blokkeert hele app | Gratis basis, Pro betaald | Nee | 9/13 |
+| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Blokkeert hele app | Alleen fooi | Nee | 8/14\* |
+| [Opal](https://apps.apple.com/us/app/id1497465230) | Blokkeert hele app | Abonnement | Nee | 4/14 |
 
-Score: 14 controles op prijs, tracking, voorwaarden en onderhoud. Hoe goed een app blokkeert telt niet mee. ‘Geen advertenties’ betekent geen eigen advertenties, beoordeeld op de beschrijving van de app, de website en het privacylabel in de App Store (gegevens gebruikt voor ‘Third-Party Advertising’ tellen als advertenties). Het onderdeel ‘Advertising’ van de leeftijdsclassificatie telt niet mee, omdat dat ook advertenties dekt die Instagram en YouTube zelf tonen.
+Score: 14 controles op prijs, tracking, voorwaarden en onderhoud. Hoe goed een app blokkeert telt niet mee. ‘Geen advertenties of upsells’: de app toont geen advertenties en verkoopt niets in de app (geen in-app-aankopen of abonnementen), dus hij prijst nooit een betaald abonnement aan. Beoordeeld op de lijst met in-app-aankopen in de App Store en, voor advertenties, op de beschrijving, de website en het privacylabel van de app. Het onderdeel ‘Advertising’ van de leeftijdsclassificatie telt niet mee, omdat dat ook advertenties dekt die Instagram en YouTube zelf tonen.
 
-\* ScreenZen: 9/14 op 5 december 2026; de laatste App Store-update (6 september 2026) is die dag 90 dagen oud, dus vanaf 6 december 8/14 als er geen update komt.
+\* ScreenZen: 8/14 op 5 december 2026; de laatste App Store-update (6 september 2026) is die dag 90 dagen oud, dus vanaf 6 december 7/14 als er geen update komt.
 
 ---
 

@@ -4,7 +4,7 @@
 
 | | StillTabs | SocialLite |
 |---|---|---|
-| In-app purchases | None | Subscription required: $9.99/month or $29.99/year (terms); App Store lists $6.99 to $47.90 |
+| In-app purchases | None | Requires a subscription to start for new users: $9.99/month or $29.99/year (terms); App Store lists $6.99 to $47.90 |
 | Account | None | Required, with phone number |
 | Data Used to Track You | None | Identifiers |
 | Locks the official apps | No | Yes |

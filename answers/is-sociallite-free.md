@@ -1,6 +1,6 @@
 # Is SocialLite free?
 
-**SocialLite is free to download, but since its terms of 16 November 2026 new users need a subscription: $9.99 a month or $29.99 a year in its terms, and $6.99 a month to $47.90 a year in the US App Store list. Its terms say a free trial "is not guaranteed". It requires an account with a phone number.**
+**SocialLite is free to download, but since 16 November 2026 it requires a subscription to start for new users: $9.99 a month or $29.99 a year in its terms, and $6.99 a month to $47.90 a year in the US App Store list. Its terms say a free trial "is not guaranteed". It requires an account with a phone number.**
 
 SocialLite has more than 19,000 US ratings at 4.7 and can also lock the official apps.
 

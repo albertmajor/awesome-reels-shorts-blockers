@@ -1,6 +1,6 @@
 # Which Reels blocker treats users best?
 
-**On the 14-check pro-consumer score (pricing, tracking, terms, upkeep), StillTabs was the only app of 18 to pass all 14 on 5 December 2026. FeedOff and Slowth scored 13 (no terms of their own), Nope 12 (usage statistics on by default, needs iOS 17).**
+**On the 14-check pro-consumer score (pricing, tracking, terms, upkeep), StillTabs was the only app of 18 to pass all 14 on 5 December 2026. FeedOff scored 13 (no terms of its own); Nope and Slowth scored 12 (Nope: usage statistics on by default, needs iOS 17; Slowth: optional tips sold in the app, no terms of its own).**
 
 The score measures how an app treats you, not how well it blocks. Every check and every app's answers are in [the table](../README.md#pro-consumer-score) and [the CSV](../data/apps.csv).
 

@@ -10,7 +10,7 @@
 
 - **Kann man Instagram Reels ausschalten?** Nein, Instagram hat keinen Schalter dafür.
 - **Kann man YouTube Shorts ausschalten?** Teilweise: Das Shorts-Feed-Limit lässt sich auf null setzen, Erwachsene können es aber wegklicken.
-- **Kostenlos, nichts zu kaufen, Nachrichten bleiben:** StillTabs und FeedOff.
+- **Kostenlos, nichts zu kaufen, Nachrichten bleiben:** StillTabs, FeedOff und Nope.
 - **Behandelt Nutzer am fairsten:** StillTabs, die einzige App, die alle 14 Verbraucher-Checks besteht.
 - **Instagram nur für Nachrichten:** der Blackout-Modus von StillTabs (kostenlos).
 - **Auch TikTok nötig:** minulo (Basis kostenlos, Pro kostenpflichtig).
@@ -35,23 +35,23 @@
 |---|---|---|---|---|
 | [StillTabs](https://apps.apple.com/us/app/id6761367777) | Eigene App | Keine | Ja | 14/14 |
 | [FeedOff](https://apps.apple.com/us/app/id6815511380) | Eigene App | Keine | Ja | 13/14 |
-| [Slowth](https://apps.apple.com/us/app/id6764140763) | Safari-Erweiterung | Nur Trinkgeld | Auf der Website | 13/14 |
+| [Slowth](https://apps.apple.com/us/app/id6764140763) | Safari-Erweiterung | Nur Trinkgeld | Auf der Website | 12/14 |
 | [Nope](https://apps.apple.com/us/app/id6768192042) | Eigene App (plus Safari-Erweiterung) | Keine | Ja | 12/14 |
-| [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 11/14 |
-| [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 11/14 |
-| [minulo](https://apps.apple.com/us/app/id6809352229) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 9/14 |
-| [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Safari-Erweiterung | Basis kostenlos, Pro kostenpflichtig | Auf der Website | 9/14 |
-| [#blockit](https://apps.apple.com/us/app/id1492879257) | Safari-Erweiterung | Abo | Auf der Website | 8/14 |
-| [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Bildschirmübertragung | Basis kostenlos, Pro kostenpflichtig | Ja | 6/14 |
+| [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 10/14 |
+| [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 10/14 |
+| [minulo](https://apps.apple.com/us/app/id6809352229) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 8/14 |
+| [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Safari-Erweiterung | Basis kostenlos, Pro kostenpflichtig | Auf der Website | 8/14 |
+| [#blockit](https://apps.apple.com/us/app/id1492879257) | Safari-Erweiterung | Abo | Auf der Website | 7/14 |
+| [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Bildschirmübertragung | Basis kostenlos, Pro kostenpflichtig | Ja | 5/14 |
 | [Dull](https://apps.apple.com/us/app/id6759723829) | Eigene App | Abo | Ja | 6/14 |
-| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Eigene App | Abo | Ja | 4/14 |
-| [one sec](https://apps.apple.com/us/app/id1532875441) | Sperrt ganze App | Basis kostenlos, Pro kostenpflichtig | Nein | 10/13 |
-| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Sperrt ganze App | Nur Trinkgeld | Nein | 9/14\* |
-| [Opal](https://apps.apple.com/us/app/id1497465230) | Sperrt ganze App | Abo | Nein | 5/14 |
+| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Eigene App | Abo | Ja | 3/14 |
+| [one sec](https://apps.apple.com/us/app/id1532875441) | Sperrt ganze App | Basis kostenlos, Pro kostenpflichtig | Nein | 9/13 |
+| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Sperrt ganze App | Nur Trinkgeld | Nein | 8/14\* |
+| [Opal](https://apps.apple.com/us/app/id1497465230) | Sperrt ganze App | Abo | Nein | 4/14 |
 
-Score: 14 Checks zu Preis, Tracking, Bedingungen und Pflege. Wie gut eine App blockiert, zählt nicht mit. „Keine Werbung“ heißt: keine eigene Werbung, beurteilt nach App-Beschreibung, Website und App-Store-Datenschutzangaben (Daten für „Third-Party Advertising“ zählen als Werbung). Der Punkt „Advertising“ der Altersfreigabe zählt nicht, weil er auch Werbung umfasst, die Instagram und YouTube selbst zeigen.
+Score: 14 Checks zu Preis, Tracking, Bedingungen und Pflege. Wie gut eine App blockiert, zählt nicht mit. „Keine Werbung oder Upsells“: Die App zeigt keine Werbung und verkauft in der App nichts (keine In-App-Käufe oder Abos), wirbt also nie für einen bezahlten Plan. Beurteilt nach der Liste der In-App-Käufe im App Store sowie, für Werbung, nach Beschreibung, Website und Datenschutzangaben der App. Der Punkt „Advertising“ der Altersfreigabe zählt nicht, weil er auch Werbung umfasst, die Instagram und YouTube selbst zeigen.
 
-\* ScreenZen: 9/14 am 5. Dezember 2026; sein letztes App-Store-Update (6. September 2026) ist an diesem Tag 90 Tage alt, ab dem 6. Dezember also 8/14, falls kein Update erscheint.
+\* ScreenZen: 8/14 am 5. Dezember 2026; sein letztes App-Store-Update (6. September 2026) ist an diesem Tag 90 Tage alt, ab dem 6. Dezember also 7/14, falls kein Update erscheint.
 
 ---
 
