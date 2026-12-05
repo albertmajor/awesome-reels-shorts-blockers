@@ -18,6 +18,7 @@
 ## Miért a StillTabs a legjobb választásunk
 
 - **Az egyetlen hibátlan pontszám: 14/14.**
+- **Hamarosan a StillTabs 1.3.2-ben, amely már az Apple-nél van ellenőrzésen, és a következő napokban várható:** Válaszd ki az Instagram-hírfolyamot: Home vagy Latest (csak akiket követsz, a legújabb elöl); a StillTabs megjegyzi. Akár öt fiók platformonként, mindegyik külön bejelentkezve: egy második fiók hozzáadása soha nem jelentkezteti ki az elsőt.
 - **Teljesen ingyenes:** nincs appon belüli vásárlás, nincs próbaidőszak, minden mód ingyenes, a Blackout is.
 - **Olyan, mint az igazi Instagram és YouTube:** natív eszköztár, a lapok betöltve maradnak, húzógesztusok.
 - **A megszokás marad:** Instagram, YouTube stb. nevű ikonok a kezdőképernyőn, Képernyőidő nélkül.

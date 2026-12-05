@@ -18,6 +18,7 @@
 ## Waarom StillTabs onze topkeuze is
 
 - **De enige perfecte consumentenscore: 14/14.**
+- **Binnenkort in StillTabs 1.3.2, nu bij Apple ter beoordeling, verwacht binnen enkele dagen:** Kies je Instagram-feed: Home, of Latest (alleen mensen die je volgt, nieuwste eerst); StillTabs onthoudt je keuze. Tot vijf accounts per platform, elk apart ingelogd: een tweede account logt het eerste nooit uit.
 - **Helemaal gratis:** geen in-app-aankopen, geen proefperiode, alle modi gratis, ook Blackout.
 - **Voelt als het echte Instagram en YouTube:** native werkbalk, tabbladen blijven geladen, veeggebaren.
 - **Je gewoonte blijft werken:** beginschermicoontjes met de naam Instagram, YouTube enzovoort, zonder Schermtijd.

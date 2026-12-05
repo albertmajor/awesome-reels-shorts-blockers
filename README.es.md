@@ -18,6 +18,7 @@
 ## Por qué StillTabs es nuestra primera opción
 
 - **La única puntuación perfecta: 14/14.**
+- **Próximamente en StillTabs 1.3.2, ya en revisión en Apple y previsto en los próximos días:** Elige tu feed de Instagram: Home o Latest (solo la gente que sigues, lo más reciente primero); StillTabs recuerda tu elección. Hasta cinco cuentas por plataforma, cada una con su propia sesión: añadir una segunda nunca cierra la sesión de la primera.
 - **Totalmente gratis:** sin compras integradas, sin prueba, todos los modos gratis, también Blackout.
 - **Se siente como el Instagram y YouTube de verdad:** barra nativa, pestañas siempre cargadas, gestos de deslizar.
 - **Tu costumbre sigue funcionando:** iconos en la pantalla de inicio llamados Instagram, YouTube, etc., sin Tiempo de uso.

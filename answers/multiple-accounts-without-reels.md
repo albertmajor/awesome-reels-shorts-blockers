@@ -2,6 +2,7 @@
 
 **Yes. [StillTabs](https://apps.apple.com/us/app/id6761367777) keeps up to five accounts per platform and removes Reels, Shorts and Explore from all of them. Free, no StillTabs account.**
 
+Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: accounts stay separate, each with its own separate storage, so adding a second account never signs you out of the first.
 
 ## Sources
 

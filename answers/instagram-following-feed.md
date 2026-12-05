@@ -2,7 +2,9 @@
 
 **Tap the Instagram logo at the top left of the home feed and choose Following: only accounts you follow, newest first. Instagram opens on Home again next time, so you pick Following each time.**
 
-- **[StillTabs](https://apps.apple.com/us/app/id6761367777)** opens Instagram's home feed with Reels, Explore and suggested posts removed. Free.
+**Coming in StillTabs 1.3.2, now with Apple for review and expected in the next few days: choose Instagram's feed.** A Home | Latest switcher at the top of the feed; Latest opens Instagram's Following feed (only accounts you follow, newest first), and StillTabs remembers the choice, so you don't pick it again each visit.
+
+- **[StillTabs](https://apps.apple.com/us/app/id6761367777)** opens Instagram's home feed with Reels, Explore and suggested posts removed. Free. Coming in 1.3.2 (days away): the Home | Latest switcher, with Latest remembered.
 
 ## Sources
 
