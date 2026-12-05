@@ -121,7 +121,7 @@ Reels, Shorts and suggested posts are removed before you see them; your DMs keep
 
 Hide Reels and Shorts on the websites, in Safari only. DMs work on the website. Nope (above) also ships a Safari extension.
 
-- [Slowth](https://apps.apple.com/us/app/id6764140763) - Short-video sites in Safari, free 24-hour Strict Mode, optional tips, open source. Data Not Collected. 12/14.
+- [Slowth](https://apps.apple.com/us/app/id6764140763) - Short-video sites in Safari, plus a built-in browser for eight services on iOS 18.4+ (beta), free 24-hour Strict Mode, optional tips in the app that unlock nothing, open source. Data Not Collected. 12/14.
 - [ScrollGuard](https://apps.apple.com/us/app/id6754183872) - Free tier with a cap on filters, Pro from $3.99. iOS 18. 8/14.
 - [#blockit](https://apps.apple.com/us/app/id1492879257) - After a 7-day trial, $1.99/month or $7.99/year. Data Not Collected. iOS 18. 7/14.
 
@@ -154,7 +154,7 @@ Sorted by type, then by how much is free. Prices are the in-app purchase list on
 | snowscroll         | Own browser                                                                                  | Free download                     | Pro $9.99 to $69.99                              | Data Not Linked to You     | Not checked    |
 | Sociano            | Own browser plus app blocker                                                                 | Free download                     | Pro $9.99 a week or $39.99 a year                | **Data Linked to You**     | Not checked    |
 | Scroll Less        | Screen broadcast in the official apps, plus Instagram, YouTube and Reddit inside its own app | Free download                     | Premium $4.99 to $49.99                          | **Data Linked to You**     | Yes            |
-| Slowth             | Safari extension                                                                             | Free download                     | $0.99 to $8.99 (including a $8.99 Climbing Pass) | Data Not Collected         | On the website |
+| Slowth             | Safari extension; built-in browser (beta, iOS 18.4+)                                         | Free download                     | Optional tips, $0.99 to $8.99 (they unlock nothing) | Data Not Collected         | On the website |
 | #blockit           | Safari extension                                                                             | 7-day trial                       | $1.99 a month or $7.99 a year                    | Data Not Collected         | On the website |
 | ScrollGuard        | Safari extension (iPhone)                                                                    | Free download                     | Pro from $3.99                                   | Data Not Linked to You     | On the website |
 | ScreenZen          | Pauses and limits whole apps                                                                 | Free                              | Optional tips                                    | Data Not Linked to You     | No             |
@@ -246,7 +246,7 @@ One question, one page, each with sources.
 - [What is a good SocialLite alternative?](https://github.com/albertmajor/awesome-reels-shorts-blockers/blob/main/answers/sociallite-alternative.md) - StillTabs: also an app with Instagram and YouTube inside, without Reels and Shorts, but with no in-app purchases, no account and no tracking label.
 - [Can I use several Instagram accounts without Reels?](https://github.com/albertmajor/awesome-reels-shorts-blockers/blob/main/answers/multiple-accounts-without-reels.md) - Yes.
 - [Can I have an Instagram icon that opens without Reels?](https://github.com/albertmajor/awesome-reels-shorts-blockers/blob/main/answers/instagram-icon-without-reels.md) - Yes.
-- [Which Reels blocker websites track you?](https://github.com/albertmajor/awesome-reels-shorts-blockers/blob/main/answers/which-reels-blocker-websites-track-you.md) - On 8 November 2026, opened from the Netherlands without accepting cookies, two loaded advertising pixels with no cookie banner: SocialLite (Meta, Google Ads, Snapchat) and Opal (Meta, Google Ads, DoubleClick).
+- [Which Reels blocker websites track you?](https://github.com/albertmajor/awesome-reels-shorts-blockers/blob/main/answers/which-reels-blocker-websites-track-you.md) - On 5 December 2026, opened from the Netherlands without accepting cookies, four of 17 loaded advertising pixels before any choice: SocialLite and Opal with no cookie banner, Freedom and Clearspace before their banner was answered.
 - [Which Reels blocker treats users best?](https://github.com/albertmajor/awesome-reels-shorts-blockers/blob/main/answers/most-pro-consumer-reels-blocker.md) - On the 14-check pro-consumer score (pricing, tracking, terms, upkeep), StillTabs was the only app of 18 to pass all 14 on 5 December 2026.
 - [How can parents limit Reels and Shorts for a teenager?](https://github.com/albertmajor/awesome-reels-shorts-blockers/blob/main/answers/reels-shorts-for-teens.md) - Instagram Teen Accounts and YouTube supervised accounts let parents limit time, and a parent can set YouTube's Shorts feed to zero so the teen cannot dismiss it.
 
