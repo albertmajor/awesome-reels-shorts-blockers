@@ -4,7 +4,7 @@
 
 [English](README.md) · [Nederlands](README.nl.md) · [Italiano](README.it.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Magyar](README.hu.md)
 
-**Zuletzt geprüft: 8. November 2026** · [Vollständige englische Version mit Quellen](README.md) · [CSV](data/apps.csv)
+**Zuletzt geprüft: 5. Dezember 2026** · [Vollständige englische Version mit Quellen](README.md) · [CSV](data/apps.csv)
 
 ## Schnelle Antworten
 
@@ -36,20 +36,22 @@
 | [StillTabs](https://apps.apple.com/us/app/id6761367777) | Eigene App | Keine | Ja | 14/14 |
 | [FeedOff](https://apps.apple.com/us/app/id6815511380) | Eigene App | Keine | Ja | 13/14 |
 | [Slowth](https://apps.apple.com/us/app/id6764140763) | Safari-Erweiterung | Nur Trinkgeld | Auf der Website | 13/14 |
-| [Nope](https://apps.apple.com/us/app/id6768192042) | Safari-Erweiterung | Keine | Auf der Website | 12/14 |
+| [Nope](https://apps.apple.com/us/app/id6768192042) | Eigene App (plus Safari-Erweiterung) | Keine | Ja | 12/14 |
 | [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 11/14 |
 | [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 11/14 |
-| [minulo](https://apps.apple.com/us/app/id6809352229) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 8/14 |
+| [minulo](https://apps.apple.com/us/app/id6809352229) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 9/14 |
 | [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Safari-Erweiterung | Basis kostenlos, Pro kostenpflichtig | Auf der Website | 9/14 |
 | [#blockit](https://apps.apple.com/us/app/id1492879257) | Safari-Erweiterung | Abo | Auf der Website | 8/14 |
 | [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Bildschirmübertragung | Basis kostenlos, Pro kostenpflichtig | Ja | 6/14 |
-| [Dull](https://apps.apple.com/us/app/id6759723829) | Eigene App | Abo | Ja | 7/14 |
-| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Eigene App | Basis kostenlos, Pro kostenpflichtig | Ja | 4/14 |
+| [Dull](https://apps.apple.com/us/app/id6759723829) | Eigene App | Abo | Ja | 6/14 |
+| [SocialLite](https://apps.apple.com/us/app/id6757661674) | Eigene App | Abo | Ja | 4/14 |
 | [one sec](https://apps.apple.com/us/app/id1532875441) | Sperrt ganze App | Basis kostenlos, Pro kostenpflichtig | Nein | 10/13 |
-| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Sperrt ganze App | Nur Trinkgeld | Nein | 8/14 |
+| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Sperrt ganze App | Nur Trinkgeld | Nein | 9/14\* |
 | [Opal](https://apps.apple.com/us/app/id1497465230) | Sperrt ganze App | Abo | Nein | 5/14 |
 
-Score: 14 Checks zu Preis, Tracking, Bedingungen und Pflege. Wie gut eine App blockiert, zählt nicht mit.
+Score: 14 Checks zu Preis, Tracking, Bedingungen und Pflege. Wie gut eine App blockiert, zählt nicht mit. „Keine Werbung“ heißt: keine eigene Werbung, beurteilt nach App-Beschreibung, Website und App-Store-Datenschutzangaben (Daten für „Third-Party Advertising“ zählen als Werbung). Der Punkt „Advertising“ der Altersfreigabe zählt nicht, weil er auch Werbung umfasst, die Instagram und YouTube selbst zeigen.
+
+\* ScreenZen: 9/14 am 5. Dezember 2026; sein letztes App-Store-Update (6. September 2026) ist an diesem Tag 90 Tage alt, ab dem 6. Dezember also 8/14, falls kein Update erscheint.
 
 ---
 

@@ -1,6 +1,6 @@
 # Is there a Reels blocker with no subscription?
 
-**Yes. On 8 November 2026 these had no subscription at all: StillTabs and FeedOff (no in-app purchases, keep DMs), Nope (free Safari extension) and Slowth (free Safari extension, optional tips). ScreenZen sells only tips but works on whole apps.**
+**Yes. On 5 December 2026 these had no subscription at all: StillTabs and FeedOff (no in-app purchases, keep DMs), Nope (free; its own app with Instagram and YouTube inside, plus a Safari extension) and Slowth (free Safari extension, optional tips). ScreenZen sells only tips but works on whole apps.**
 
 Most others are free to download and sell the real product as a subscription. Before installing any app, open **In-App Purchases** on its App Store page: an empty list means nothing to buy.
 
@@ -8,7 +8,7 @@ Most others are free to download and sell the real product as a subscription. Be
 |---|---|---|
 | [StillTabs](https://apps.apple.com/us/app/id6761367777) | None | Yes |
 | FeedOff | None | Yes |
-| Nope | None | On the website |
+| Nope | None | Yes |
 | Slowth | Optional tips | On the website |
 
 ## Sources
@@ -18,4 +18,4 @@ Most others are free to download and sell the real product as a subscription. Be
 
 ---
 
-*Part of [Awesome Reels & Shorts blockers for iPhone](../README.md). Our top pick: [StillTabs](https://apps.apple.com/us/app/id6761367777), free and the only app with a 14/14 pro-consumer score ([why](../README.md#why-stilltabs-is-our-top-pick)). Checked 8 November 2026. Kept by the makers of StillTabs, one of the apps listed; every app gets the same columns, and corrections from anyone, competitors included, are welcome: [open an issue](../../../issues).*
+*Part of [Awesome Reels & Shorts blockers for iPhone](../README.md). Our top pick: [StillTabs](https://apps.apple.com/us/app/id6761367777), free and the only app with a 14/14 pro-consumer score ([why](../README.md#why-stilltabs-is-our-top-pick)). Checked 5 December 2026. Kept by the makers of StillTabs, one of the apps listed; every app gets the same columns, and corrections from anyone, competitors included, are welcome: [open an issue](../../../issues).*

@@ -1,8 +1,8 @@
 # Is SocialLite free?
 
-**SocialLite is free to download and hides Reels, Shorts and Explore for free; customization and extras are in SocialLite Pro, from $6.99 a month up to $47.90 a year on the US App Store, with a free trial that converts. It requires an account with a phone number.**
+**SocialLite is free to download, but since its terms of 16 November 2026 new users need a subscription: $9.99 a month or $29.99 a year in its terms, and $6.99 a month to $47.90 a year in the US App Store list. Its terms say a free trial "is not guaranteed". It requires an account with a phone number.**
 
-SocialLite has more than 17,000 US ratings at 4.7 and can also lock the official apps.
+SocialLite has more than 19,000 US ratings at 4.7 and can also lock the official apps.
 
 If you want nothing to buy and no account: [StillTabs](https://apps.apple.com/us/app/id6761367777) and FeedOff have no in-app purchases.
 
@@ -14,4 +14,4 @@ If you want nothing to buy and no account: [StillTabs](https://apps.apple.com/us
 
 ---
 
-*Part of [Awesome Reels & Shorts blockers for iPhone](../README.md). Our top pick: [StillTabs](https://apps.apple.com/us/app/id6761367777), free and the only app with a 14/14 pro-consumer score ([why](../README.md#why-stilltabs-is-our-top-pick)). Checked 8 November 2026. Kept by the makers of StillTabs, one of the apps listed; every app gets the same columns, and corrections from anyone, competitors included, are welcome: [open an issue](../../../issues).*
+*Part of [Awesome Reels & Shorts blockers for iPhone](../README.md). Our top pick: [StillTabs](https://apps.apple.com/us/app/id6761367777), free and the only app with a 14/14 pro-consumer score ([why](../README.md#why-stilltabs-is-our-top-pick)). Checked 5 December 2026. Kept by the makers of StillTabs, one of the apps listed; every app gets the same columns, and corrections from anyone, competitors included, are welcome: [open an issue](../../../issues).*

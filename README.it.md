@@ -4,7 +4,7 @@
 
 [English](README.md) · [Nederlands](README.nl.md) · **Italiano** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Magyar](README.hu.md)
 
-**Ultimo controllo: 8 novembre 2026** · [Versione inglese completa con le fonti](README.md) · [CSV](data/apps.csv)
+**Ultimo controllo: 5 dicembre 2026** · [Versione inglese completa con le fonti](README.md) · [CSV](data/apps.csv)
 
 ## Risposte rapide
 
@@ -36,20 +36,22 @@
 | [StillTabs](https://apps.apple.com/us/app/id6761367777) | App propria | Nessuno | Sì | 14/14 |
 | [FeedOff](https://apps.apple.com/us/app/id6815511380) | App propria | Nessuno | Sì | 13/14 |
 | [Slowth](https://apps.apple.com/us/app/id6764140763) | Estensione Safari | Solo mance | Sul sito | 13/14 |
-| [Nope](https://apps.apple.com/us/app/id6768192042) | Estensione Safari | Nessuno | Sul sito | 12/14 |
+| [Nope](https://apps.apple.com/us/app/id6768192042) | App propria (più estensione Safari) | Nessuno | Sì | 12/14 |
 | [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | App propria | Base gratis, Pro a pagamento | Sì | 11/14 |
 | [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | App propria | Base gratis, Pro a pagamento | Sì | 11/14 |
-| [minulo](https://apps.apple.com/us/app/id6809352229) | App propria | Base gratis, Pro a pagamento | Sì | 8/14 |
+| [minulo](https://apps.apple.com/us/app/id6809352229) | App propria | Base gratis, Pro a pagamento | Sì | 9/14 |
 | [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Estensione Safari | Base gratis, Pro a pagamento | Sul sito | 9/14 |
 | [#blockit](https://apps.apple.com/us/app/id1492879257) | Estensione Safari | Abbonamento | Sul sito | 8/14 |
 | [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Trasmissione schermo | Base gratis, Pro a pagamento | Sì | 6/14 |
-| [Dull](https://apps.apple.com/us/app/id6759723829) | App propria | Abbonamento | Sì | 7/14 |
-| [SocialLite](https://apps.apple.com/us/app/id6757661674) | App propria | Base gratis, Pro a pagamento | Sì | 4/14 |
+| [Dull](https://apps.apple.com/us/app/id6759723829) | App propria | Abbonamento | Sì | 6/14 |
+| [SocialLite](https://apps.apple.com/us/app/id6757661674) | App propria | Abbonamento | Sì | 4/14 |
 | [one sec](https://apps.apple.com/us/app/id1532875441) | Blocca l'app intera | Base gratis, Pro a pagamento | No | 10/13 |
-| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Blocca l'app intera | Solo mance | No | 8/14 |
+| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Blocca l'app intera | Solo mance | No | 9/14\* |
 | [Opal](https://apps.apple.com/us/app/id1497465230) | Blocca l'app intera | Abbonamento | No | 5/14 |
 
-Punteggio: 14 controlli su prezzo, tracciamento, termini e aggiornamenti. Non misura quanto bene blocca.
+Punteggio: 14 controlli su prezzo, tracciamento, termini e aggiornamenti. Non misura quanto bene blocca. «Niente pubblicità» significa niente pubblicità propria, in base alla descrizione dell'app, al suo sito e all'etichetta privacy dell'App Store (i dati usati per «Third-Party Advertising» contano come pubblicità). La voce «Advertising» della classificazione per età non viene usata, perché copre anche la pubblicità che Instagram e YouTube mostrano da sé.
+
+\* ScreenZen: 9/14 il 5 dicembre 2026; il suo ultimo aggiornamento sull'App Store (6 settembre 2026) compie 90 giorni quel giorno, quindi dal 6 dicembre ha 8/14 se non viene aggiornata.
 
 ---
 

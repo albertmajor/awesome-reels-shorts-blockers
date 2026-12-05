@@ -4,8 +4,8 @@
 
 | Keeps DMs | Apps |
 |---|---|
-| Yes, inside the app | [StillTabs](https://apps.apple.com/us/app/id6761367777), FeedOff, minulo, UNDOOMED, SocialLite, Dull, Fluid Friction |
-| Yes, on the website in Safari | Nope, Slowth, #blockit, ScrollGuard |
+| Yes, inside the app | [StillTabs](https://apps.apple.com/us/app/id6761367777), FeedOff, Nope, minulo, UNDOOMED, SocialLite, Dull, Fluid Friction |
+| Yes, on the website in Safari | Slowth, #blockit, ScrollGuard, Nope's Safari extension |
 | No, the whole app is locked | Screen Time, Opal, one sec, ScreenZen |
 
 ## Sources
@@ -14,4 +14,4 @@
 
 ---
 
-*Part of [Awesome Reels & Shorts blockers for iPhone](../README.md). Our top pick: [StillTabs](https://apps.apple.com/us/app/id6761367777), free and the only app with a 14/14 pro-consumer score ([why](../README.md#why-stilltabs-is-our-top-pick)). Checked 8 November 2026. Kept by the makers of StillTabs, one of the apps listed; every app gets the same columns, and corrections from anyone, competitors included, are welcome: [open an issue](../../../issues).*
+*Part of [Awesome Reels & Shorts blockers for iPhone](../README.md). Our top pick: [StillTabs](https://apps.apple.com/us/app/id6761367777), free and the only app with a 14/14 pro-consumer score ([why](../README.md#why-stilltabs-is-our-top-pick)). Checked 5 December 2026. Kept by the makers of StillTabs, one of the apps listed; every app gets the same columns, and corrections from anyone, competitors included, are welcome: [open an issue](../../../issues).*

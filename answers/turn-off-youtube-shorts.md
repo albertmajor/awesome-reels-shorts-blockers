@@ -5,7 +5,7 @@
 ## To remove Shorts everywhere on iPhone
 
 - **[StillTabs](https://apps.apple.com/us/app/id6761367777)** removes the Shorts tab, Shorts shelves and autoplaying previews in Standard mode, and in Strict mode opens YouTube on your subscriptions and sends Shorts links out of the Shorts player. Free.
-- **Nope** and **Slowth** hide Shorts on youtube.com in Safari.
+- **Nope** hides Shorts in its own app and on youtube.com in Safari; **Slowth** hides them on youtube.com in Safari.
 - On a computer, the Unhook browser extension does it; it has no iPhone app.
 
 ## Sources
@@ -16,4 +16,4 @@
 
 ---
 
-*Part of [Awesome Reels & Shorts blockers for iPhone](../README.md). Our top pick: [StillTabs](https://apps.apple.com/us/app/id6761367777), free and the only app with a 14/14 pro-consumer score ([why](../README.md#why-stilltabs-is-our-top-pick)). Checked 8 November 2026. Kept by the makers of StillTabs, one of the apps listed; every app gets the same columns, and corrections from anyone, competitors included, are welcome: [open an issue](../../../issues).*
+*Part of [Awesome Reels & Shorts blockers for iPhone](../README.md). Our top pick: [StillTabs](https://apps.apple.com/us/app/id6761367777), free and the only app with a 14/14 pro-consumer score ([why](../README.md#why-stilltabs-is-our-top-pick)). Checked 5 December 2026. Kept by the makers of StillTabs, one of the apps listed; every app gets the same columns, and corrections from anyone, competitors included, are welcome: [open an issue](../../../issues).*

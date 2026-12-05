@@ -4,7 +4,7 @@
 
 [English](README.md) · [Nederlands](README.nl.md) · [Italiano](README.it.md) · **Français** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Magyar](README.hu.md)
 
-**Dernière vérification : 8 novembre 2026** · [Version anglaise complète avec les sources](README.md) · [CSV](data/apps.csv)
+**Dernière vérification : 5 décembre 2026** · [Version anglaise complète avec les sources](README.md) · [CSV](data/apps.csv)
 
 ## Réponses rapides
 
@@ -36,20 +36,22 @@
 | [StillTabs](https://apps.apple.com/us/app/id6761367777) | App propre | Aucun | Oui | 14/14 |
 | [FeedOff](https://apps.apple.com/us/app/id6815511380) | App propre | Aucun | Oui | 13/14 |
 | [Slowth](https://apps.apple.com/us/app/id6764140763) | Extension Safari | Pourboires seulement | Sur le site | 13/14 |
-| [Nope](https://apps.apple.com/us/app/id6768192042) | Extension Safari | Aucun | Sur le site | 12/14 |
+| [Nope](https://apps.apple.com/us/app/id6768192042) | App propre (et extension Safari) | Aucun | Oui | 12/14 |
 | [UNDOOMED](https://apps.apple.com/us/app/id6751837079) | App propre | Base gratuite, Pro payant | Oui | 11/14 |
 | [Fluid Friction](https://apps.apple.com/us/app/id6782510849) | App propre | Base gratuite, Pro payant | Oui | 11/14 |
-| [minulo](https://apps.apple.com/us/app/id6809352229) | App propre | Base gratuite, Pro payant | Oui | 8/14 |
+| [minulo](https://apps.apple.com/us/app/id6809352229) | App propre | Base gratuite, Pro payant | Oui | 9/14 |
 | [ScrollGuard](https://apps.apple.com/us/app/id6754183872) | Extension Safari | Base gratuite, Pro payant | Sur le site | 9/14 |
 | [#blockit](https://apps.apple.com/us/app/id1492879257) | Extension Safari | Abonnement | Sur le site | 8/14 |
 | [Scroll Less](https://apps.apple.com/us/app/id6741134096) | Diffusion d'écran | Base gratuite, Pro payant | Oui | 6/14 |
-| [Dull](https://apps.apple.com/us/app/id6759723829) | App propre | Abonnement | Oui | 7/14 |
-| [SocialLite](https://apps.apple.com/us/app/id6757661674) | App propre | Base gratuite, Pro payant | Oui | 4/14 |
+| [Dull](https://apps.apple.com/us/app/id6759723829) | App propre | Abonnement | Oui | 6/14 |
+| [SocialLite](https://apps.apple.com/us/app/id6757661674) | App propre | Abonnement | Oui | 4/14 |
 | [one sec](https://apps.apple.com/us/app/id1532875441) | Bloque l'app entière | Base gratuite, Pro payant | Non | 10/13 |
-| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Bloque l'app entière | Pourboires seulement | Non | 8/14 |
+| [ScreenZen](https://apps.apple.com/us/app/id1541027222) | Bloque l'app entière | Pourboires seulement | Non | 9/14\* |
 | [Opal](https://apps.apple.com/us/app/id1497465230) | Bloque l'app entière | Abonnement | Non | 5/14 |
 
-Score : 14 contrôles sur le prix, le suivi, les conditions et les mises à jour. Il ne mesure pas l'efficacité du blocage.
+Score : 14 contrôles sur le prix, le suivi, les conditions et les mises à jour. Il ne mesure pas l'efficacité du blocage. « Pas de pub » veut dire pas de publicité propre, d'après la description de l'app, son site et son étiquette de confidentialité de l'App Store (les données utilisées pour « Third-Party Advertising » comptent comme de la pub). La mention « Advertising » de la classification par âge n'est pas utilisée, car elle couvre aussi les pubs qu'Instagram et YouTube affichent eux-mêmes.
+
+\* ScreenZen : 9/14 le 5 décembre 2026 ; sa dernière mise à jour sur l'App Store (6 septembre 2026) a 90 jours ce jour-là, donc 8/14 à partir du 6 décembre sans nouvelle mise à jour.
 
 ---
 
